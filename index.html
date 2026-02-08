@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Valentine</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-effects"></div>
+
+    <main class="container">
+        <!-- Welcome Screen (Initially Visible) -->
+        <div class="card glass-effect" id="welcomeCard">
+            <div class="card-content">
+                <div class="welcome-emoji-container">
+                    <div class="wave-emoji">👋</div>
+                    <div class="smile-emoji">😊</div>
+                </div>
+                <h1 class="welcome-title">Hi There!</h1>
+                <p class="welcome-subtitle"></p>
+                <button id="startBtn" class="lovely-btn">
+                    Click Me <span class="btn-icon">💖</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Photo Section (Initially Hidden) -->
+        <div class="card glass-effect hidden" id="photoCard">
+            <div class="card-content">
+                <div class="heart-container-small">
+                    <div class="heart-beat-small">❤️</div>
+                </div>
+
+                <h2 class="photo-title" id="photoTitle">Our Memory 1</h2>
+
+                <div class="photo-frame">
+                    <img id="currentPhoto" src="https://placehold.co/400x400/800000/D4AF37?text=Memory+1"
+                        alt="Our Memory">
+                    <video id="currentVideo" class="hidden" controls playsinline>
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="button-container">
+                    <button id="nextBtn" class="lovely-btn">
+                        Next <span class="btn-icon">❤️</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Proposal Section (Initially Hidden) -->
+        <div class="card glass-effect hidden" id="proposalCard">
+            <div class="card-content">
+                <div class="heart-container">
+                    <div class="heart-beat">❤️</div>
+                </div>
+                <h1 class="title">Will you be my Valentine?</h1>
+
+                <div class="proposal-buttons">
+                    <button id="yesBtn" class="lovely-btn primary">Yes!</button>
+                    <button id="noBtn" class="lovely-btn secondary">No</button>
+                </div>
+
+                <div id="noReactionContainer" class="hidden">
+                    <img id="noImage" src="" alt="Reaction" class="reaction-img hidden">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
